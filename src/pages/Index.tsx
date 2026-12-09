@@ -1,0 +1,29 @@
+import PageLayout from "@/components/layout/PageLayout";
+import SEO from "@/components/layout/SEO";
+import LandingIntro from "@/components/sections/LandingIntro";
+import About from "@/components/sections/About";
+import Education from "@/components/sections/Education";
+import Experience from "@/components/sections/Experience";
+import Publications from "@/components/sections/Publications";
+import Skills from "@/components/sections/Skills";
+import { personImg } from "@/lib/constants";
+
+const Index = () => {
+  return (
+    <PageLayout>
+      <SEO
+        title="Leandro R. Venâncio | Researcher & Engineer"
+        description="Leandro R. Venâncio personal webpage."
+        imageUrl={personImg}
+      />
+      <LandingIntro />
+      <About />
+      <Education />
+      <Experience />
+      <Publications />
+      <Skills />
+    </PageLayout>
+  );
+};
+
+export default Index;

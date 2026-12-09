@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Update this to your GitHub Pages production URL once deployed:
+# Example: https://lrvnc.github.io/me/sitemap.xml
+Sitemap: https://lrvnc.github.io/me/sitemap.xml
